@@ -1,0 +1,7 @@
+pandapower>=3.0
+pandas>=2.2
+matplotlib>=3.8
+ipykernel>=6.29
+numba>=0.60
+openpyxl>=3.1
+nbconvert>=7
