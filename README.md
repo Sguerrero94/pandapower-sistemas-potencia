@@ -1,6 +1,6 @@
 # Análisis de sistemas de potencia con Python y pandapower
 
-Estudios de sistemas de potencia con [pandapower](https://www.pandapower.org/), NumPy y Matplotlib.
+Estudios de sistemas de potencia con [pandapower](https://www.pandapower.org/). Python se usó solo para definir los componentes del sistema y extraer los resultados; los cálculos los hace pandapower.
 
 | Carpeta | Estudio |
 |---|---|
