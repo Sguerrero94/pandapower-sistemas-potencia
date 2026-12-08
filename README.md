@@ -6,8 +6,8 @@ Estudios de sistemas de potencia con [pandapower](https://www.pandapower.org/), 
 |---|---|
 | [01-flujo-de-carga-9-nodos](simulaciones/01-flujo-de-carga-9-nodos) | Flujo de carga: sistema IEEE de 9 nodos |
 | [02-control-de-tension](simulaciones/02-control-de-tension) | Control de tensión y flujo de potencia |
-| [05-cortocircuito](simulaciones/05-cortocircuito) | Análisis de cortocircuito |
-| [07-reles-de-sobrecorriente](simulaciones/07-reles-de-sobrecorriente) | Coordinación de relés de sobrecorriente |
+| [03-cortocircuito](simulaciones/03-cortocircuito) | Análisis de cortocircuito |
+| [04-reles-de-sobrecorriente](simulaciones/04-reles-de-sobrecorriente) | Coordinación de relés de sobrecorriente |
 
 ## Cómo ejecutarlo
 
